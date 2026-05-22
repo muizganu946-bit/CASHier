@@ -1,0 +1,14 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="36" fill="#FFF5EA"/>
+  <path d="M155 205C155 145 218 108 320 108C422 108 485 145 485 205H155Z" fill="#E39A42"/>
+  <rect x="180" y="207" width="280" height="30" rx="15" fill="#8B1E13"/>
+  <rect x="170" y="238" width="300" height="26" rx="13" fill="#F5D56B"/>
+  <rect x="186" y="265" width="268" height="32" rx="16" fill="#6AB04A"/>
+  <rect x="174" y="299" width="292" height="24" rx="12" fill="#F8C36C"/>
+  <path d="M160 325H480C470 359 414 382 320 382C226 382 170 359 160 325Z" fill="#CF7D22"/>
+  <circle cx="244" cy="150" r="6" fill="#FFF6D4"/>
+  <circle cx="320" cy="138" r="6" fill="#FFF6D4"/>
+  <circle cx="398" cy="156" r="6" fill="#FFF6D4"/>
+  <rect x="86" y="78" width="192" height="36" rx="18" fill="#0F766E"/>
+  <text x="108" y="102" fill="#FFF9F4" font-family="Arial, sans-serif" font-size="22" font-weight="700">Signature Burger</text>
+</svg>

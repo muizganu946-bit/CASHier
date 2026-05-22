@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
+  <title id="title">Menu item placeholder</title>
+  <desc id="desc">Default placeholder image for menu items loaded from Microsoft Access.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7d9a6" />
+      <stop offset="100%" stop-color="#f4a261" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="28" fill="url(#bg)" />
+  <circle cx="160" cy="98" r="48" fill="#fff4df" opacity="0.9" />
+  <path d="M112 150c14-16 31-24 48-24s34 8 48 24" fill="none" stroke="#fff4df" stroke-linecap="round" stroke-width="18" />
+  <rect x="78" y="172" width="164" height="16" rx="8" fill="#fff4df" opacity="0.9" />
+</svg>

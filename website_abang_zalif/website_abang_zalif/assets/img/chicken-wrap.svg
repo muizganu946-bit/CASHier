@@ -1,0 +1,10 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="36" fill="#FFF8EF"/>
+  <path d="M208 116L462 238L330 344L110 222L208 116Z" fill="#F2D5A8"/>
+  <path d="M252 136L430 224L326 306L168 226L252 136Z" fill="#F8E7C7"/>
+  <path d="M246 162L378 228L306 286L194 228L246 162Z" fill="#69A74C"/>
+  <path d="M280 150L378 198L328 238L240 196L280 150Z" fill="#D96D23"/>
+  <path d="M214 258L324 312L286 344L178 292L214 258Z" fill="#E4B16D"/>
+  <rect x="86" y="82" width="236" height="36" rx="18" fill="#EF6C21"/>
+  <text x="108" y="106" fill="#FFF9F4" font-family="Arial, sans-serif" font-size="22" font-weight="700">Crispy Chicken Wrap</text>
+</svg>

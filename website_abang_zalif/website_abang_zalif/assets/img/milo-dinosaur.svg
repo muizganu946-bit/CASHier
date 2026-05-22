@@ -1,0 +1,12 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="36" fill="#FFF8F1"/>
+  <path d="M246 104H394L378 318C375 344 351 364 320 364C289 364 265 344 262 318L246 104Z" fill="#8B5A3B"/>
+  <path d="M258 120H382L368 304C366 324 346 340 320 340C294 340 274 324 272 304L258 120Z" fill="#A06B47"/>
+  <path d="M272 100H368L354 146H286L272 100Z" fill="#E4C69A"/>
+  <circle cx="286" cy="142" r="8" fill="#5E3B26"/>
+  <circle cx="320" cy="130" r="8" fill="#5E3B26"/>
+  <circle cx="352" cy="144" r="8" fill="#5E3B26"/>
+  <path d="M320 74V106" stroke="#E6E2D6" stroke-width="10" stroke-linecap="round"/>
+  <rect x="84" y="78" width="176" height="36" rx="18" fill="#EF6C21"/>
+  <text x="106" y="102" fill="#FFF9F4" font-family="Arial, sans-serif" font-size="22" font-weight="700">Milo Dinosaur</text>
+</svg>

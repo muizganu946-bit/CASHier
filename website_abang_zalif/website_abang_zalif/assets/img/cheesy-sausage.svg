@@ -1,0 +1,9 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="36" fill="#FFF7ED"/>
+  <path d="M162 248C162 208 194 176 234 176H406C446 176 478 208 478 248C478 288 446 320 406 320H234C194 320 162 288 162 248Z" fill="#D6772A"/>
+  <path d="M212 230C212 214 224 202 240 202H400C416 202 428 214 428 230V266C428 282 416 294 400 294H240C224 294 212 282 212 266V230Z" fill="#F6B84D"/>
+  <path d="M236 226C250 242 266 242 280 226C294 242 310 242 324 226C338 242 354 242 368 226C382 242 398 242 412 226" stroke="#FFF3C4" stroke-width="10" stroke-linecap="round"/>
+  <path d="M248 264C266 280 286 280 304 264C322 280 342 280 360 264C378 280 398 280 416 264" stroke="#FFF3C4" stroke-width="10" stroke-linecap="round"/>
+  <rect x="88" y="78" width="178" height="36" rx="18" fill="#0F766E"/>
+  <text x="110" y="102" fill="#FFF9F4" font-family="Arial, sans-serif" font-size="22" font-weight="700">Cheesy Sausage</text>
+</svg>

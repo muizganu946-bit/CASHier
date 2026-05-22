@@ -1,0 +1,16 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="36" fill="#FFF7EE"/>
+  <rect x="134" y="254" width="372" height="34" rx="17" fill="#915A2B"/>
+  <rect x="172" y="150" width="316" height="8" rx="4" transform="rotate(10 172 150)" fill="#C48A56"/>
+  <rect x="160" y="194" width="328" height="8" rx="4" transform="rotate(-8 160 194)" fill="#C48A56"/>
+  <rect x="220" y="132" width="34" height="34" rx="10" transform="rotate(10 220 132)" fill="#C96822"/>
+  <rect x="272" y="140" width="34" height="34" rx="10" transform="rotate(10 272 140)" fill="#D9782A"/>
+  <rect x="324" y="148" width="34" height="34" rx="10" transform="rotate(10 324 148)" fill="#C96822"/>
+  <rect x="376" y="156" width="34" height="34" rx="10" transform="rotate(10 376 156)" fill="#D9782A"/>
+  <rect x="232" y="178" width="34" height="34" rx="10" transform="rotate(-8 232 178)" fill="#C96822"/>
+  <rect x="286" y="170" width="34" height="34" rx="10" transform="rotate(-8 286 170)" fill="#D9782A"/>
+  <rect x="340" y="162" width="34" height="34" rx="10" transform="rotate(-8 340 162)" fill="#C96822"/>
+  <rect x="394" y="154" width="34" height="34" rx="10" transform="rotate(-8 394 154)" fill="#D9782A"/>
+  <rect x="92" y="80" width="160" height="36" rx="18" fill="#EF6C21"/>
+  <text x="114" y="104" fill="#FFF9F4" font-family="Arial, sans-serif" font-size="22" font-weight="700">Satay Skewers</text>
+</svg>

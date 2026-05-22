@@ -1,0 +1,13 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="36" fill="#FFF4EA"/>
+  <path d="M214 116L252 286H388L426 116H214Z" fill="#E34E2E"/>
+  <rect x="240" y="118" width="22" height="138" rx="11" fill="#F6C64F"/>
+  <rect x="278" y="92" width="22" height="164" rx="11" fill="#F2B233"/>
+  <rect x="316" y="108" width="22" height="148" rx="11" fill="#F7CE67"/>
+  <rect x="354" y="84" width="22" height="172" rx="11" fill="#F3B943"/>
+  <rect x="220" y="274" width="200" height="32" rx="16" fill="#B32020"/>
+  <path d="M250 186C268 168 286 168 304 186" stroke="#FFF3CD" stroke-width="10" stroke-linecap="round"/>
+  <path d="M314 200C332 182 350 182 368 200" stroke="#FFF3CD" stroke-width="10" stroke-linecap="round"/>
+  <rect x="90" y="78" width="170" height="36" rx="18" fill="#0F766E"/>
+  <text x="112" y="102" fill="#FFF9F4" font-family="Arial, sans-serif" font-size="22" font-weight="700">Loaded Fries</text>
+</svg>
