@@ -1,4 +1,10 @@
-<!DOCTYPE html>
+<?php
+declare(strict_types=1);
+
+require_once __DIR__ . DIRECTORY_SEPARATOR . 'lib' . DIRECTORY_SEPARATOR . 'helpers.php';
+
+$today = today_date();
+?><!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
